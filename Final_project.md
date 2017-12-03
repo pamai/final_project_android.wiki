@@ -39,3 +39,11 @@ Pocket Schedule เป็นAndroid Application ที่ทำขึ้นม�
     * ส่ง Access Token และชื่อตารางไปเพื่อ Query ข้อมูลออกมา
   * ตัวอย่าง response ของAPI
     * ได้ข้อมูลที่ Query ออกมา เป็นObject
+
+### Video
+***
+https://youtu.be/IRVIU1u0sCo
+
+### APK
+***
+https://drive.google.com/file/d/1HGkAPS9YU2O8_rK029FW9BpjBGKO0wuE/view?usp=sharing
