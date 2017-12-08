@@ -31,7 +31,7 @@ Pocket Schedule เป็นAndroid Application ที่ทำขึ้นม�
 * Facebook Login API
   * https://developers.facebook.com/docs/facebook-login/android
   * ตัวอย่าง response ของAPI
-    * ได้ Access Token สำรหับ Authentication
+    * ได้ Access Token สำหรับ Authentication
 
 * Firebase API
   * https://firebase.google.com/docs/database/android/start/
